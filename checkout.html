@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mavella | Secure Checkout</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MAVella CHECKOUT -->
+<main class="checkout-page">
+    <div class="checkout-card">
+         <div class="checkout-progress">
+            <p>🔒 SECURE CHECKOUT</p>
+            <div class="progress-line"></div>
+        </div>
+
+        <div class="checkout-content">
+           
+<section class="checkout-bag">
+
+    <h2>YOUR BAG</h2>
+
+    <div class="checkout-products" id="checkout-products">
+        <!-- Cart products will appear here -->
+    </div>
+
+    <div class="checkout-summary">
+
+        <div class="summary-row">
+            <span>Shipping</span>
+            <span id="checkout-shipping">Calculated at checkout</span>
+        </div>
+
+        <div class="summary-row">
+            <span>Taxes</span>
+            <span id="checkout-tax">₹0</span>
+        </div>
+
+        <div class="summary-row summary-total">
+            <strong>Total</strong>
+            <strong id="checkout-total">₹0</strong>
+        </div>
+
+    </div>
+
+</section>
+            <!-- RIGHT: CHECKOUT FORM -->
+            
+<section class="checkout-form">
+
+    <h2>CHECKOUT</h2>
+
+    <form id="checkout-form">
+
+        <label for="customer-email">EMAIL</label>
+        <input type="email" id="customer-email"
+            placeholder="Enter your email" required>
+
+        <h3>SHIPPING ADDRESS</h3>
+
+        <label for="customer-name">FULL NAME</label>
+        <input type="text" id="customer-name"
+            placeholder="Your full name" required>
+
+        <label for="customer-phone">PHONE NUMBER</label>
+        <input type="tel" id="customer-phone"
+            placeholder="Your phone number" required>
+
+        <label for="customer-address">ADDRESS</label>
+        <textarea id="customer-address"
+            placeholder="House number, street and area" required></textarea>
+
+        <label for="customer-city">CITY</label>
+        <input type="text" id="customer-city"
+            placeholder="City" required>
+
+        <label for="customer-pincode">PINCODE</label>
+        <input type="text" id="customer-pincode"
+            placeholder="6-digit PIN code" required>
+
+        <h3>PAYMENT</h3>
+
+        <select id="payment-method" required>
+            <option value="">Select payment method</option>
+            <option value="cod">Cash on Delivery</option>
+            <option value="online">Online Payment</option>
+        </select>
+
+        <button type="submit" id="place-order">
+            PLACE ORDER
+        </button>
+
+    </form>
+
+</section>
+
+
+        </div>
+
+    </div>
+
+</main>
+
+    
+    <script src="checkout.js"></script>
+
+</body>
+</html>

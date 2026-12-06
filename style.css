@@ -1,0 +1,2901 @@
+ @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap');
+ @font-face {
+    font-family: 'Quotes Script';
+    src: url('fonts/QuotesScript.ttf') format('truetype');
+}
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 45px;
+    background-color:#f8cbdc;
+}
+.logo img{
+    width: 190px;
+    height: auto;
+}
+   .navbar {
+    display: flex;
+    gap: 70px;
+}
+.navbar a {
+    text-decoration: none;
+    color: #8f3151;
+    font-size: 25px;
+}
+/* Header icons */
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.header-icons button {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.header-icons img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* ==================== HERO SECTION ==================== */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 650px;
+    padding: 50px 70px;
+    background-color: #f8cbdc;
+    overflow: hidden;
+    position: relative;
+    }
+/* Burgundy curved shape */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 640px;
+    background-color: #8f3151;
+    border-radius: 165px 165px 0 0;
+    right: -20px;
+    top: 60px;
+    z-index: 0;
+}
+/* Light red curved shape */
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 330px;
+    height: 640px;
+    background-color:#feeeee;
+    border-radius:165px 165px 0 0;
+    right: 180px;
+    top: 60px;
+    z-index: 0;
+}
+/* Hero text */
+.hero-content {
+    width: 32%;
+    z-index: 2;
+     text-align: center;
+    transform: translateY(-70px);
+}
+
+.hero-content h1 {
+    font-size: 80px;
+    line-height: 1.05;
+    color: #d86b9b;
+    font-family:'Quotes Script', cursive;
+    font-weight: bold;
+}
+
+.shop-button {
+        display: inline-block;
+    margin-top: 25px;
+    padding: 8px 28px;
+    background-color: #d86b9b;
+    color: white;
+    text-decoration: none;
+    border-radius: 35px;
+    font-size: 32px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+
+}
+
+/* Model area */
+.hero-image {
+    width: 55%;
+    height: 600px;
+    position: relative;
+    display: flex;
+    justify-content:flex-start;
+    align-items: flex-end;
+    z-index: 2;
+}
+
+/* Model */
+.hero-image > img {
+    width: 450px;
+    height: auto;
+    object-fit: contain;
+     position: relative;
+    z-index: 3;
+    margin-left: 30px;
+    transform: translateY(50px);
+}
+
+/* Hero flowers */
+.hero-flowers {
+    position: absolute;
+    right: 2px;
+    bottom: -55px;
+    width:470px;
+    z-index: 1;
+}
+
+.hero-flowers img {
+    width: 120%;
+    height: auto;
+}
+/* Featured Product Card */
+.featured-product {
+    position: absolute;
+    width: 180px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 18px;
+    text-align: center;
+    z-index: 4;
+}
+/* Featured product image */
+.product-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.featured-product {
+    position: absolute;
+    width:220px;
+    height:370px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 18px;
+    text-align: center;
+    z-index: 4;
+    right: 50px;
+    top: 250px;
+}
+/* Product image box */
+.product-image {
+    width: 140px;
+    height: 140px;
+    margin: 0 auto;
+    background-color: #feeeee;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Product dots */
+.product-dots {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.product-dots span {
+    width: 18px;
+    height: 18px;
+    background-color: #d9d9d9;
+    border-radius: 50%;
+}
+/* Product image box */
+.product-image {
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
+    background-color: #feeeee;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Product dots */
+.product-dots {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 12px;
+}
+
+.product-dots span {
+    width: 18px;
+    height: 18px;
+    background-color: #d9d9d9;
+    border-radius: 50%;
+}
+.featured-product h3 {
+    margin-top: 14px;
+    font-size: 17px;
+    color: #a63c5d;
+    font-family: 'Fredoka', sans-serif;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.product-price {
+    margin-top: 12px;
+    font-size: 24px;
+    color: #a63c5d;
+    font-family: Georgia, serif;
+}
+.benefits {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-top: -160px;
+    margin-left:-900px;
+    position: relative;
+    z-index: 5;
+}
+.benefit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.benefit-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+.benefit p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #222;
+    text-transform: lowercase;
+}
+
+.benefit small {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: #222;
+    margin-top: 3px;
+}
+/* SHOP BY CATEGORY */
+.categories {
+    background-color: white;
+    margin: 30px 23px;
+    padding: 30px 27px 35px;
+    border-radius: 60px;
+    position: relative;
+    z-index: 2;
+}
+.categories h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-style: italic;
+    font-weight: bold;
+    color: #d86b9b;
+    text-decoration: underline;
+    text-decoration-color: black;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+    margin-bottom: 25px;
+}
+/* Category items layout */
+.category-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+/* Individual category */
+.category {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Category images */
+.category img {
+    width: 184px;
+    height: 184px;
+    object-fit: contain;
+    border-radius: 50%;
+    background-color: #cbd4dc;
+    display: block;
+}
+/* Category names */
+.category p {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #222;
+    margin-top: 22px;
+}
+/* CONTINUOUS MAVella PINK BACKGROUND */
+
+body {
+    background-color: #f8cbdc;
+}
+.header,
+.hero,
+.sale-banner,
+.second-banner,
+.footer {
+    background-color: #f8cbdc;
+}
+/* ==================== SALE BANNER ==================== */
+
+.sale-banner {
+    width: calc(100% - 54px);
+    margin: 30px 27px;
+    border: 5px solid white;
+    border-radius: 60px;
+    overflow: hidden;
+}
+
+.sale-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* ==================== FOOTER ==================== */
+
+.footer {
+    background-color: #f8cbdc;
+    padding: 50px 60px 25px;
+    text-align: center;
+}
+
+/* Follow Mavella */
+.footer-follow {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-follow h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 28px;
+    color: #8f3151;
+}
+
+.footer-follow a {
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    color: #8f3151;
+}
+
+/* Footer navigation links */
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #8f3151;
+}
+
+/* Copyright */
+.footer-bottom {
+    margin-top: 35px;
+    padding-top: 20px;
+    border-top: 1px solid #d86b9b;
+}
+
+.footer-bottom p {
+    font-family: Georgia, serif;
+    font-size: 14px;
+    color: #8f3151;
+}
+/* ADD TO CART BUTTON */
+.add-to-cart {
+    margin-top: 12px;
+    padding: 9px 20px;
+    background-color: #d86b9b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    cursor: pointer;
+}
+/* Cart button */
+.cart-button {
+    position: relative;
+}
+
+/* Cart quantity */
+#cart-count {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background-color: #d86b9b;
+    color: white;
+    font-size: 12px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* MAVella - SHOPPING CART PANEL */
+
+.cart-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 400px;
+    max-width: 100%;
+    height: 100vh;
+    background-color: #fff5f9;
+    z-index: 1000;
+    padding: 25px;
+    box-shadow: -5px 0 20px rgba(0, 0, 0, 0.15);
+    transform: translateX(100%);
+    transition: transform 0.4s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-panel.active {
+    transform: translateX(0);
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #f0c4d7;
+}
+
+.cart-header h2 {
+    color: #8b345c;
+    font-family: Georgia, serif;
+}
+
+#close-cart {
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+    color: #8b345c;
+}
+
+.cart-items {
+    flex: 1;
+    padding: 25px 0;
+}
+
+.cart-footer {
+    border-top: 1px solid #f0c4d7;
+    padding-top: 20px;
+}
+
+.cart-footer h3 {
+    color: #8b345c;
+    margin-bottom: 15px;
+}
+
+#checkout-button {
+    width: 100%;
+    padding: 13px;
+    background-color: #d86b9b;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* =================================
+   MAVella - CHECKOUT PAGE
+================================= */
+
+.checkout-page {
+    min-height: 100vh;
+    background-color: #f8cbdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.checkout-card {
+    width: 100%;
+    max-width: 1000px;
+    background-color: white;
+    padding: 35px 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Secure checkout heading */
+
+.checkout-progress {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.checkout-progress p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.progress-line {
+    width: 100%;
+    height: 5px;
+    background-color: #f1dfe5;
+    border-radius: 10px;
+    position: relative;
+}
+
+.progress-line::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 50%;
+    height: 5px;
+    background-color: #dca0aa;
+    border-radius: 10px;
+}
+
+/* Two-column layout */
+
+.checkout-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.checkout-bag {
+    padding-right: 35px;
+    border-right: 1px solid #eeeeee;
+}
+
+.checkout-form {
+    padding-left: 0;
+}
+
+.checkout-bag h2,
+.checkout-form h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 25px;
+    color: #292929;
+}
+
+/* Order summary */
+
+.checkout-summary {
+    border-top: 1px solid #eeeeee;
+    margin-top: 25px;
+    padding-top: 18px;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    color: #777;
+    font-size: 14px;
+}
+
+.summary-total {
+    color: #8b345c;
+    font-size: 17px;
+}
+
+/* Checkout form */
+
+.checkout-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.checkout-form label {
+    font-size: 12px;
+    margin: 12px 0 7px;
+    color: #444;
+}
+
+.checkout-form h3 {
+    font-size: 15px;
+    margin: 20px 0 5px;
+    color: #333;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8d8d8;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    background-color:#f8cbdc;
+}
+
+.checkout-form textarea {
+    min-height: 75px;
+    resize: vertical;
+}
+
+/* Place order button */
+
+#place-order {
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #dca0aa;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#place-order:hover {
+    background-color: #c87591;
+}
+
+/* Mobile layout */
+
+@media (max-width: 700px) {
+
+    .checkout-card {
+        padding: 25px 20px;
+    }
+
+    .checkout-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .checkout-bag {
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 1px solid #eeeeee;
+        padding-bottom: 25px;
+    }
+}
+
+/* MAVella - CHECKOUT PRODUCT DISPLAY */
+
+.checkout-content {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 35px;
+}
+
+.checkout-product {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e8b8c8;
+}
+
+.checkout-product img {
+    width: 110px;
+    height: 125px;
+    object-fit: contain;
+    background-color: white;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.checkout-product h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.checkout-product p {
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.checkout-remove {
+    background-color: #d86b9b;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 6px 14px;
+    cursor: pointer;
+}
+
+/* ORDER CONFIRMATION PAGE */
+
+.confirmation-page {
+    min-height: 100vh;
+    background-color: #f8cbdc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.confirmation-card {
+    width: 100%;
+    max-width: 650px;
+    background-color: white;
+    padding: 50px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.success-icon {
+    width: 75px;
+    height: 75px;
+    background-color: #f8cbdc;
+    color: #8b3157;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    margin: 0 auto 25px;
+}
+
+.confirmation-label {
+    color: #a34d70;
+    letter-spacing: 4px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.confirmation-card h1 {
+    color: #632c45;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.confirmation-message {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.order-details {
+    background-color: #fff3f7;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.order-details h2 {
+    color: #632c45;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.order-details p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+    color: #666;
+    font-size: 14px;
+}
+
+.order-details strong {
+    color: #632c45;
+    text-align: right;
+}
+
+.confirmation-footer {
+    color: #a34d70;
+    margin-bottom: 25px;
+}
+
+.continue-shopping {
+    display: inline-block;
+    background-color: #8b3157;
+    color: white;
+    text-decoration: none;
+    padding: 14px 28px;
+    border-radius: 25px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.continue-shopping:hover {
+    background-color: #632c45;
+}
+
+@media (max-width: 600px) {
+    .confirmation-card {
+        padding: 30px 20px;
+    }
+
+    .confirmation-card h1 {
+        font-size: 25px;
+    }
+
+    .order-details p {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .order-details strong {
+        text-align: left;
+    }
+}
+.confirmed-items h2 {
+    color: white;
+}
+
+/* MAVella SHOP PAGE */
+
+.shop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 45px;
+    background-color: #f8cbdc;
+}
+
+.shop-logo img {
+    width: 190px;
+    height: auto;
+    display: block;
+}
+
+.shop-navigation {
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+
+.shop-navigation a {
+    color: #963653;
+    text-decoration: none;
+    font-size: 22px;
+}
+
+.shop-header-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.shop-header-icons a {
+    color: #963653;
+    text-decoration: none;
+}
+
+.shop-page {
+    min-height: 100vh;
+    background-color: #f8cbdc;
+    padding: 10px 45px 55px;
+}
+
+.shop-heading {
+    text-align: center;
+    margin-top: -25px;
+    margin-bottom: 55px;
+    transform: translateY(-45px);
+}
+
+.shop-heading h1 {
+    color: #963653;
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.shop-heading p {
+    color: #704052;
+    font-size: 18px;
+}
+
+.shop-products {
+    background-color: white;
+    padding: 35px;
+    border-radius: 25px;
+}
+
+.shop-products h2 {
+    color: #963653;
+    font-size: 25px;
+    margin-bottom: 30px;
+}
+
+/* MAVella SHOP LAYOUT */
+
+.shop-layout {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 35px;
+    background-color: white;
+    margin: 30px 27px;
+    padding: 35px;
+    border-radius: 25px;
+}
+
+/* LEFT FILTER SIDEBAR */
+
+.shop-filters {
+    padding-right: 25px;
+    border-right: 1px solid #f0dce4;
+}
+
+.shop-filters h2 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    color: #963653;
+    margin-bottom: 25px;
+}
+
+.filter-group {
+    padding: 18px 0;
+    border-bottom: 1px solid #eadde2;
+}
+
+.filter-group h3 {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    color: #632c45;
+}
+
+/* RIGHT PRODUCT AREA */
+
+.shop-catalogue {
+    min-width: 0;
+}
+
+.shop-sort {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.shop-sort p {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #632c45;
+}
+
+.shop-sort select {
+    padding: 10px 15px;
+    border: 1px solid #e8b8c8;
+    border-radius: 8px;
+    background-color: #fff5f8;
+    color: #632c45;
+    font-size: 14px;
+}
+
+/* MAVella SHOP PAGE DESIGN */
+
+.shop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 45px;
+    background-color: #f8cbdc;
+}
+
+.shop-title {
+    text-align: center;
+}
+
+.shop-title h1 {
+    color: #963653;
+    font-size: 38px;
+    margin-bottom: 8px;
+}
+
+.shop-title p {
+    color: #704052;
+    font-size: 17px;
+}
+
+.shop-page {
+    background-color: #f8cbdc;
+    min-height: 100vh;
+    padding: 45px;
+}
+
+.shop-layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    gap: 35px;
+    background-color: white;
+    padding: 35px;
+    border-radius: 30px;
+}
+
+/* FILTER SIDEBAR */
+
+.shop-filters {
+    border-right: 1px solid #f0d5df;
+    padding-right: 28px;
+}
+
+.shop-filters h2 {
+    color: #963653;
+    font-size: 24px;
+    margin-bottom: 28px;
+}
+
+.filter-group {
+    padding: 18px 0;
+    border-bottom: 1px solid #f0d5df;
+}
+
+.filter-group h3 {
+    color: #963653;
+    font-size: 17px;
+    margin-bottom: 12px;
+}
+
+.filter-group > label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 9px 0;
+    color: #704052;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* COLOUR SWATCHES */
+
+.colour-options {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.colour-options label {
+    cursor: pointer;
+}
+
+.colour-options input {
+    display: none;
+}
+
+.colour-swatch {
+    display: block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+}
+
+.colour-swatch.pink {
+    background-color: #f5a8c4;
+}
+
+.colour-swatch.red {
+    background-color: #8f001e;
+}
+
+.colour-swatch.beige {
+    background-color: #ead8c2;
+}
+
+.colour-swatch.black {
+    background-color: #111;
+}
+
+.colour-swatch.white {
+    background-color: white;
+}
+
+.colour-options input:checked + .colour-swatch {
+    outline: 2px solid #963653;
+    outline-offset: 3px;
+}
+
+/* PRICE SLIDER */
+
+#price-filter {
+    width: 100%;
+    accent-color: #a63c5d;
+    cursor: pointer;
+}
+
+.filter-group p {
+    color: #704052;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+/* PRODUCT AREA */
+
+.shop-catalogue {
+    min-width: 0;
+}
+
+.shop-sort {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.shop-sort p {
+    color: #963653;
+    font-size: 20px;
+}
+
+#sort-products {
+    padding: 12px 18px;
+    border: 1px solid #efb6cb;
+    border-radius: 10px;
+    background-color: #fff5f8;
+    color: #704052;
+    font-size: 14px;
+}
+
+/* MAVella PRODUCT CARDS */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 28px 15px;
+}
+
+.shop-product-card {
+    text-align: center;
+    min-width: 0;
+}
+
+.shop-product-image {
+    position: relative;
+    height: 170px;
+    background-color:#fce0e9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.shop-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.wishlist-button {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: none;
+    border: none;
+    color: #963653;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.shop-product-card h3 {
+    color: #963653;
+    font-size: 15px;
+    margin-top: 12px;
+}
+
+.shop-product-price {
+    color: #632c45;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
+.shop-add-to-cart {
+    background-color: #a83d64;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 9px 20px;
+    cursor: pointer;
+}
+
+/* =================================
+   MAVella PRODUCT DETAILS PAGE
+================================= */
+
+.product-details-page {
+    min-height: 100vh;
+    background-color: #f8cbdc;
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 55px;
+    padding: 45px 6%;
+    align-items: start;
+}
+
+/* PRODUCT GALLERY */
+
+.product-gallery {
+    display: grid;
+    grid-template-columns: 125px minmax(0, 1fr);
+    gap: 20px;
+    align-items: start;
+}
+
+.product-thumbnails {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.product-thumbnails img {
+    width: 100%;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.gallery-arrow {
+    border: none;
+    background: none;
+    font-size: 25px;
+    color: #632c45;
+    cursor: pointer;
+}
+
+.main-product-image {
+    width: 100%;
+    height: 620px;
+    background-color: #eee9e1;
+    border-radius: 12px;
+    overflow: hidden;
+}
+.main-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* PRODUCT INFORMATION */
+
+.product-information {
+    padding: 35px;
+    color: #292929;
+    background-color: #ffffff;
+    border-radius: 22px;
+    min-height: 600px;
+    box-shadow: 0 4px 20px rgba(99, 44, 69, 0.06);
+}
+
+.product-information h1 {
+    font-size: 30px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.product-detail-price {
+    font-size: 21px;
+    margin-bottom: 35px;
+}
+
+.product-information h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.product-description {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.product-features {
+    padding-left: 22px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* COLOURS */
+
+.product-colours {
+    margin: 25px 0;
+}
+
+.product-colours p,
+.product-sizes p {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.colour-choice {
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.colour-choice.cream {
+    background-color: #eee4d5;
+}
+
+.colour-choice.pink {
+    background-color:#861629;
+}
+
+/* SIZES */
+
+.product-sizes {
+    margin: 25px 0;
+}
+
+.product-sizes button {
+    padding: 10px 17px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 9px;
+    background-color: #333;
+    color: white;
+    cursor: pointer;
+}
+
+/* ADD TO BASKET */
+
+.product-add-cart {
+    width: 100%;
+    padding: 16px;
+    background-color: #d86b9b;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* PRODUCT THUMBNAIL GALLERY */
+
+.product-thumbnails {
+    height: 620px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 5px;
+    scrollbar-width: thin;
+    scrollbar-color: #d8a1b5 transparent;
+}
+
+.product-thumbnails img {
+    width: 100%;
+    height: 125px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.product-thumbnails .gallery-arrow {
+    flex-shrink: 0;
+    position: sticky;
+    background-color: #f8f5ef;
+    z-index: 2;
+}
+.colour-choice.maroon {
+    background-color: #861629;
+    border: 1px solid #861629;
+}
+
+.colour-choice.cream {
+    background-color: #eee4d5;
+    border: 1px solid #e2d5c3;
+}
+.product-sizes button {
+    background-color: #eee4d5;
+    color: #632c45;
+    border: 1px solid #e2d5c3;
+    transition: 0.2s ease;
+}
+.product-sizes button.selected {
+    background-color: #d86b9b;
+    color: white;
+    border: 2px solid #632c45;
+    transition: all 0.2s ease;
+    transform: translateY(-2px);
+}
+/* Selected colour highlight */
+.colour-choice.selected {
+    outline: 3px solid #d86b9b;
+    outline-offset: 4px;
+    box-shadow: 0 0 0 2px white;
+    transform: scale(1.08);
+    transition: 0.2s ease;
+}
+/* SIZE FILTER */
+.size-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.size-options label {
+    cursor: pointer;
+}
+
+.size-options input {
+    display: none;
+}
+
+.size-options span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 38px;
+    border: 1px solid #d8a1b7;
+    border-radius: 6px;
+    color: #632c45;
+    background: #fff;
+    font-size: 13px;
+    transition: 0.2s ease;
+}
+
+.size-options input:checked + span {
+    background: #d86b9b;
+    color: white;
+    border-color: #632c45;
+}
+
+/* COLOUR FILTER */
+
+.colour-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 12px;
+    margin-top: 16px;
+}
+
+.colour-options label {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 14px;
+    color: #632c45;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.colour-swatch {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    border: 1px solid #d8c3cc;
+    display: inline-block;
+}
+
+.colour-swatch.cream { background: #f5ead7; }
+.colour-swatch.maroon { background: #632c45; }
+.colour-swatch.red { background: #c83245; }
+.colour-swatch.black { background: #222222; }
+.colour-swatch.white { background: #ffffff; }
+.colour-swatch.pink { background: #f4a6c1; }
+
+.colour-options input:checked + .colour-swatch {
+    outline: 2px solid #d86b9b;
+    outline-offset: 3px;
+}
+
+/* UPCOMING PRODUCT BOXES */
+
+.coming-soon-card {
+    text-align: center;
+}
+
+.coming-soon-image {
+    width: 100%;
+    height: 184px;
+    background: #fce0e9;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.coming-soon-image span {
+    color: #632c45;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.coming-soon-card h3 {
+    margin-top: 14px;
+}
+
+/* MAVella CUSTOM SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #fce0e9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ad3b68;
+    border-radius: 20px;
+    border: 2px solid #fce0e9;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #842747;
+}
+
+/* MAVella SHOP - FIXED LAYOUT WITH SCROLLING PRODUCTS */
+
+@media (min-width: 701px) {
+
+    body:has(.shop-page) {
+        overflow: hidden;
+    }
+
+    .shop-header {
+        height: 110px;
+    }
+
+    .shop-page {
+        height: calc(100vh - 110px);
+        min-height: 0;
+        padding: 20px 45px;
+        overflow: hidden;
+    }
+
+    .shop-layout {
+        height: 100%;
+        min-height: 0;
+        margin: 0 27px;
+        overflow: hidden;
+    }
+
+    .shop-filters {
+        overflow-y: auto;
+        min-height: 0;
+    }
+
+    .shop-catalogue {
+        display: flex;
+        flex-direction: column;
+        min-height: 0;
+        overflow: hidden;
+    }
+
+    .shop-sort {
+        flex-shrink: 0;
+    }
+
+    .shop-products-scroll {
+        flex: 1;
+        min-height: 0;
+        overflow-y: auto;
+        overflow-x: hidden;
+        padding: 5px 10px 20px 0;
+        scrollbar-width: thin;
+        scrollbar-color: #ad3b68 #fce0e9;
+    }
+}
+/* MAVella SEARCH AND ACCOUNT PANELS */
+
+.icon-panel {
+    display: none;
+    position: fixed;
+    top: 110px;
+    right: 35px;
+    width: 350px;
+    padding: 30px;
+    background: #fff;
+    border: 1px solid #f3c4d7;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    z-index: 9999;
+}
+
+.icon-panel.active {
+    display: block;
+}
+
+.icon-panel h2 {
+    color: #632c45;
+    margin-bottom: 12px;
+}
+
+.icon-panel p {
+    color: #632c45;
+    margin-bottom: 15px;
+}
+
+.icon-panel input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d86b9b;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.icon-panel form button {
+    width: 100%;
+    padding: 12px;
+    background: #632c45;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.panel-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: #632c45;
+}
+
+/* =================================
+   MAVELLA COLLECTIONS PAGE
+================================= */
+
+.collections-body {
+    margin: 0;
+    padding: 0;
+    background: #ff91b9;
+    font-family: Arial, sans-serif;
+    color: #632c45;
+}
+
+/* HEADER */
+
+.collections-header {
+    width: 72%;
+    margin: 25px 0 0 3%;
+    padding: 22px 5%;
+    box-sizing: border-box;
+    background: #fff7fb;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.collections-logo {
+    color: #632c45;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.collections-header nav {
+    display: flex;
+    gap: 22px;
+}
+
+.collections-header nav a {
+    color: #632c45;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.collections-icons a {
+    color: #632c45;
+    text-decoration: none;
+    font-size: 11px;
+}
+
+/* MAIN PANEL */
+
+.collections-main {
+    width: 68%;
+    margin: 0 0 25px 3%;
+    padding: 20px 4% 30px;
+    box-sizing: border-box;
+    background: #fff7fb;
+}
+
+/* Hide the extra heading to match the reference */
+
+.collections-main > h1,
+.collections-subtitle {
+    display: none;
+}
+
+/* COLLECTION GRID */
+
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-top: 10px;
+}
+
+.collection-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #632c45;
+    min-width: 0;
+}
+
+.collection-card img {
+    width: 100%;
+    aspect-ratio: 3 / 7;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    background: #f7dce8;
+}
+
+.collection-card span {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    font-size: 11px;
+    font-weight: 500;
+    color: #632c45;
+}
+
+/* NEWSLETTER */
+
+.collections-newsletter {
+    margin-top: 55px;
+    min-height: 175px;
+    background:
+        linear-gradient(rgba(255, 230, 241, 0.72),
+                        rgba(255, 230, 241, 0.72)),
+        linear-gradient(135deg, #f7c6d9, #fce8ef, #edb5ce);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.collections-newsletter > div {
+    width: 75%;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.65);
+}
+
+.collections-newsletter h2 {
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 0 12px;
+    color: #632c45;
+}
+
+.collections-newsletter p {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.collections-newsletter form {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.collections-newsletter input {
+    width: 65%;
+    padding: 9px;
+    border: none;
+    border-bottom: 1px solid #ad5479;
+    background: transparent;
+    outline: none;
+}
+
+.collections-newsletter button {
+    padding: 9px 14px;
+    border: none;
+    background: #632c45;
+    color: white;
+    cursor: pointer;
+    font-size: 10px;
+}
+
+/* FOOTER */
+
+.collections-footer {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.collections-footer h2 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.collections-footer p,
+.collections-footer span {
+    font-size: 10px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+    .collections-header,
+    .collections-main {
+        width: 94%;
+        margin-left: 3%;
+    }
+
+    .collections-header {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .collections-header nav {
+        gap: 12px;
+    }
+
+    .collections-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .collections-newsletter > div {
+        width: 90%;
+        padding: 15px;
+    }
+}
+/* COLLECTIONS WHITE PANEL SIZE */
+
+.collections-header,
+.collections-main {
+    width: 80%;
+    margin-left: 3%;
+    box-sizing: border-box;
+}
+
+.collections-header {
+    border-radius: 24px 24px 0 0;
+    padding: 22px 5%;
+}
+
+.collections-main {
+    border-radius: 0 0 24px 24px;
+    padding: 20px 4% 30px;
+    margin-bottom: 35px;
+}
+.collections-body {
+    background: #F8CBDC;
+}
+/* MAVELLA FOOTER */
+
+.collections-footer {
+    width: 100%;
+    min-height: 105px;
+    background: #fff7fb;
+    border-radius: 16px;
+    padding: 25px 15px 15px;
+    margin-top: 50px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+}
+
+.collections-footer::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    left: 15px;
+    right: 15px;
+    height: 1px;
+    background: #e9a5c1;
+}
+
+.collections-footer h2 {
+    margin: 15px 0 0;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #713b55;
+}
+
+.collections-footer p {
+    margin: 15px 0 0;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #92536d;
+}
+
+.collections-footer span {
+    margin: 15px 0 0;
+    font-size: 12px;
+    color: #92536d;
+}
+
+/* MAVella COLLECTIONS FOOTER */
+
+.collections-footer {
+    width: 100%;
+    min-height: 105px;
+    margin-top: 35px;
+    padding: 35px 15px 15px;
+    box-sizing: border-box;
+    background: #fff7fb;
+    border-radius: 16px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    position: relative;
+}
+
+.collections-footer::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    left: 15px;
+    right: 15px;
+    height: 1px;
+    background: #e9a5c1;
+}
+
+.collections-footer h2 {
+    margin: 0;
+    justify-self: start;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #713b55;
+}
+
+.collections-footer p {
+    margin: 0;
+    justify-self: center;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-style: italic;
+    color: #92536d;
+}
+
+.collections-footer span {
+    margin: 0;
+    justify-self: end;
+    font-size: 12px;
+    color: #92536d;
+}
+/* MAVELLA COLLECTIONS - FINAL LAYOUT */
+
+.collections-body {
+    position: relative;
+    min-height: 100vh;
+    background: #F8CBDC;
+    overflow-x: hidden;
+}
+
+/* Header */
+.collections-header {
+    width: 76%;
+    margin: 25px 0 0 3%;
+    padding: 22px 5%;
+    box-sizing: border-box;
+    background: #fff7fb;
+    border-radius: 24px 24px 0 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0px;
+}
+
+/* Logo */
+.collections-logo img {
+    width: 190px;
+    height: auto;
+    display: block;
+}
+
+/* Tagline */
+.collections-tagline {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    color: #92536d;
+    white-space: nowrap;
+}
+
+/* White panel */
+.collections-main {
+    width: 76%;
+    margin: 0 0 35px 3%;
+    padding: 20px 4% 30px;
+    box-sizing: border-box;
+    background: #fff7fb;
+    border-radius: 0 0 24px 24px;
+}
+/* Larger Mavella floral artwork */
+
+.collections-floral {
+    position: absolute;
+    top: 50%;
+    right: -3%;
+    width: 31%;
+    max-width: none;
+    transform: translateY(-50%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.collections-floral img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* RESTORE MAVella COLLECTION LAYOUT */
+
+.collections-body {
+    position: relative;
+    background: #F8CBDC;
+    overflow-x: hidden;
+}
+
+.collections-main {
+    width: 76%;
+    margin: 25px 0 25px 3%;
+    padding: 35px 4% 40px;
+    box-sizing: border-box;
+    background: #fff7fb;
+    border-radius: 24px;
+    position: relative;
+}
+
+/* Keep all four collection cards in one row */
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    width: 100%;
+    margin-top: 25px;
+    position: relative;
+}
+
+.collection-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    text-decoration: none;
+    color: #632c45;
+}
+
+.collection-card img {
+    display: block;
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.collection-card span {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #632c45;
+}
+
+/* Floral illustration stays in the pink area */
+.collections-floral {
+    position: absolute;
+    top: 170px;
+    right: 2%;
+    width: 20%;
+    z-index: 2;
+}
+
+.collections-floral img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+    .collections-main {
+        width: 94%;
+        margin-left: 3%;
+    }
+
+    .collections-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .collections-floral {
+        display: none;
+    }
+}
+/* MAVELLA COLLECTIONS - FINAL FIX (keep at the very bottom) */
+
+/* Smaller white box, leaving the pink area free on the right */
+.collections-header,
+.collections-main {
+    width: 70%;
+    margin-left: 3%;
+}
+
+/* Tagline stays on the right of the logo */
+.collections-tagline {
+    margin-left: auto;
+}
+
+/* Floral illustration sits in the pink area, outside the white box */
+.collections-floral {
+    position: absolute;
+    top: 50%;
+    right: 2.5%;
+    width: 22%;
+    transform: translateY(-50%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+/* Tablet and mobile */
+@media (max-width: 900px) {
+    .collections-header,
+    .collections-main {
+        width: 94%;
+    }
+
+    .collections-floral {
+        display: none;
+    }
+}
+/* MAVELLA COLLECTIONS - FLORAL MATCHES WHITE BOX (KEEP AT THE VERY BOTTOM) */
+.collections-body {
+    padding: 25px 0;
+}
+.collections-header {
+    margin-top: 0;
+    padding-top: 50px;
+}
+
+.collections-main {
+    margin-top: 0;
+    margin-bottom: 0;
+    border-radius: 0 0 24px 24px;
+    padding-top: 12px;
+}
+.collections-floral {
+    position: absolute;
+    top: 25px;
+    bottom: 25px;
+    right: -3%;
+    width: 30%;
+    max-width: none;
+    transform: none;
+    z-index: 2;
+    pointer-events: none;
+}
+.collections-floral img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+/* MAVELLA COLLECTION PRODUCT PAGE (outerwear, dresses, swimwear, suits) */
+
+.collection-page {
+    background: #fff7fb;
+    margin: 25px 27px 40px;
+    padding: 30px;
+    border-radius: 24px;
+}
+
+.collection-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.collection-title {
+    background: #f8cbdc;
+    color: #632c45;
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 12px 28px;
+    border-radius: 30px;
+}
+
+.collection-sort {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: 1px solid #f0c4d7;
+    border-radius: 30px;
+    padding: 10px 18px;
+    font-size: 14px;
+    color: #92536d;
+}
+
+.collection-sort select {
+    border: none;
+    background: transparent;
+    color: #632c45;
+    font-size: 14px;
+    font-weight: 700;
+    outline: none;
+    cursor: pointer;
+}
+
+.collection-page .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.collection-page .shop-product-card {
+    background: #fff;
+    border: 1px solid #f6dce7;
+    border-radius: 16px;
+    padding: 10px 10px 14px;
+    text-align: left;
+}
+
+.collection-page .shop-product-image {
+    height: 280px;
+    border-radius: 12px;
+}
+
+.collection-page .shop-product-card h3 {
+    color: #3b1a2a;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    font-weight: 500;
+    margin-top: 12px;
+}
+
+.collection-page .shop-product-price {
+    color: #3b1a2a;
+    font-weight: 700;
+    margin: 6px 0 12px;
+}
+
+.collection-page .shop-add-to-cart {
+    width: 100%;
+    padding: 11px;
+    background: #8f3151;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.collection-empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 0;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #92536d;
+}
+
+@media (max-width: 900px) {
+    .collection-page .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+/* Mavella Dresses product grid */
+
+#product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    margin-top: 28px;
+}
+
+#product-grid .shop-product-card {
+    width: 100%;
+    min-width: 0;
+}
+
+#product-grid .shop-product-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    overflow: hidden;
+    position: relative;
+}
+
+#product-grid .shop-product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Responsive layout */
+
+@media (max-width: 1000px) {
+    #product-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 700px) {
+    #product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    #product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5c6d8;
+}
+
+/* MAVELLA NEW ARRIVALS - FINAL DRAFT MATCH */
+
+.new-arrivals {
+    width: 100%;
+    aspect-ratio: 913 / 515;
+    position: relative;
+    overflow: hidden;
+    background-color: #f5c6d8;
+}
+
+/* Frames */
+
+.arrival-card {
+    position: absolute;
+    border: 2px solid white;
+    border-radius: 19px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.arrival-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center center;
+}
+
+/* First dress */
+
+.arrival-one {
+    left: 5.7%;
+    top: 2.9%;
+    width: 21.7%;
+    height: 94.5%;
+}
+
+/* Second dress */
+
+.arrival-two {
+    left: 23.4%;
+    top: 23.1%;
+    width: 26.6%;
+    height: 70.9%;
+}
+
+/* Third dress */
+
+.arrival-three {
+    left: 52.9%;
+    top: 4.5%;
+    width: 22.3%;
+    height: 70.9%;
+}
+
+/* Fourth dress */
+
+.arrival-four {
+    left: 73%;
+    top: 23.1%;
+    width: 24.1%;
+    height: 70.9%;
+}
+
+/* Heading */
+
+.arrival-title {
+    position: absolute;
+    top: 53%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(42px, 7.2vw, 130px);
+    font-weight: 400;
+    color: white;
+
+    white-space: nowrap;
+    z-index: 10;
+    pointer-events: none;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .arrival-card {
+        border-radius: 12px;
+        border-width: 1.5px;
+    }
+
+    .arrival-title {
+        font-size: 8vw;
+    }
+}
+/* Clickable New Arrivals images */
+
+.arrival-card {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.arrival-card img {
+    transition: transform 0.4s ease;
+}
+
+.arrival-card:hover img {
+    transform: scale(1.05);
+}
+
+/* ================================
+   MAVELLA AI STYLIST CHATBOT
+================================ */
+
+.mavella-chat-page {
+    background: #f8edf1;
+    padding: 55px 20px 75px;
+    min-height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mavella-chat {
+    width: 100%;
+    max-width: 760px;
+    background: #fffdfd;
+    border: 1px solid #ead3dc;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 15px 45px rgba(92, 25, 53, 0.10);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Chat top bar */
+
+.mavella-chat-header {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 20px 24px;
+    background: #6b1738;
+    color: #fff;
+}
+
+.stylist-avatar,
+.message-avatar {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #f2c5d5;
+    color: #6b1738;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.stylist-info {
+    flex: 1;
+}
+
+.stylist-info h1 {
+    font-size: 18px;
+    margin: 0 0 5px;
+    font-weight: 600;
+}
+
+.stylist-info p {
+    margin: 0;
+    font-size: 12px;
+    color: #f4dce5;
+}
+
+.online-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #9ed8a9;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+.restart-chat {
+    border: 1px solid rgba(255,255,255,0.45);
+    background: transparent;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.restart-chat:hover {
+    background: rgba(255,255,255,0.12);
+}
+
+/* Message area */
+
+.mavella-chat-messages {
+    min-height: 350px;
+    max-height: 520px;
+    overflow-y: auto;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background: #fffafa;
+}
+
+.chat-message {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    max-width: 90%;
+}
+
+.bot-message {
+    align-self: flex-start;
+}
+
+.user-message {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+}
+
+.message-avatar {
+    width: 30px;
+    height: 30px;
+    font-size: 15px;
+}
+
+.user-message .message-avatar {
+    display: none;
+}
+
+.message-content {
+    background: #f6e7ed;
+    color: #552038;
+    padding: 14px 17px;
+    border-radius: 4px 18px 18px 18px;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.message-content p {
+    margin: 0 0 8px;
+}
+
+.message-content p:last-child {
+    margin-bottom: 0;
+}
+
+.user-message .message-content {
+    background: #6b1738;
+    color: #fff;
+    border-radius: 18px 4px 18px 18px;
+}
+
+.chat-emoji {
+    color: #a23d65;
+}
+
+/* Clickable answers */
+
+.mavella-chat-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 24px 20px 64px;
+    background: #fffafa;
+}
+
+.chat-option {
+    border: 1px solid #d9a8bb;
+    background: #fff;
+    color: #6b1738;
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.chat-option:hover {
+    background: #6b1738;
+    color: white;
+    border-color: #6b1738;
+}
+
+.chat-option:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+/* Message input */
+
+.mavella-chat-input {
+    margin: 0 24px;
+    padding: 10px 10px 10px 18px;
+    border: 1px solid #e4c5d2;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+}
+
+.mavella-chat-input input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #552038;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.mavella-chat-input input::placeholder {
+    color: #b18b9b;
+}
+
+.mavella-chat-input button {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #6b1738;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.mavella-chat-input button:hover {
+    background: #8c2850;
+}
+
+.mavella-chat-input svg {
+    width: 19px;
+    height: 19px;
+}
+
+.chat-footer-note {
+    text-align: center;
+    font-size: 11px;
+    color: #b18b9b;
+    padding: 14px 10px 18px;
+    margin: 0;
+}
+
+/* Outfit suggestion inside chat */
+
+.outfit-suggestion {
+    margin-top: 12px;
+    padding: 15px;
+    border: 1px solid #e7c6d3;
+    border-radius: 14px;
+    background: #fff;
+}
+
+.outfit-suggestion h3 {
+    color: #6b1738;
+    font-size: 16px;
+    margin: 0 0 8px;
+}
+
+.outfit-suggestion p {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.outfit-suggestion button {
+    border: none;
+    border-radius: 22px;
+    background: #6b1738;
+    color: white;
+    padding: 11px 16px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .mavella-chat-page {
+        padding: 25px 12px 40px;
+    }
+
+    .mavella-chat {
+        border-radius: 16px;
+    }
+
+    .mavella-chat-header {
+        padding: 16px;
+        gap: 9px;
+    }
+
+    .stylist-info h1 {
+        font-size: 15px;
+    }
+
+    .restart-chat {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+
+    .mavella-chat-messages {
+        min-height: 330px;
+        padding: 20px 14px;
+    }
+
+    .mavella-chat-options {
+        padding: 0 14px 18px 14px;
+        gap: 8px;
+    }
+
+    .chat-option {
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+
+    .mavella-chat-input {
+        margin: 0 14px;
+    }
+}
+.mavella-chat-page {
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f8edf1;
+}
+.mavella-chat-page {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    padding: 0;
+    margin: 0;
+}
+
+.mavella-chat {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* MAVELLA CHAT - POSITION INPUT AT THE BOTTOM */
+
+.mavella-chat-page {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.mavella-chat {
+    height: 100%;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Let the conversation fill the empty space */
+
+.mavella-chat-messages {
+    flex: 1;
+    min-height: 0;
+    max-height: none;
+}
+
+/* Keep the options and input below the conversation */
+
+.mavella-chat-options {
+    flex-shrink: 0;
+}
+
+/* Input stays near the bottom */
+
+.mavella-chat-input {
+    flex-shrink: 0;
+    margin-bottom: 0;
+}
+
+/* Footer note stays below the input */
+
+.chat-footer-note {
+    flex-shrink: 0;
+}

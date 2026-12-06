@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop All | Mavella</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SHOP HEADER -->
+<header class="shop-header">
+
+    <div class="shop-logo">
+        <a href="Index.html">
+            <img src="images/mavella logo.png" alt="Mavella">
+        </a>
+    </div>
+
+    <div class="shop-title">
+        <h1>Explore Mavella</h1>
+        <p>Find your style. Wear your vibe.</p>
+    </div>
+
+    <div class="shop-header-icons">
+        <a href="search.html">Search</a>
+    </div>
+
+</header>
+
+<!-- SHOP PAGE -->
+<main class="shop-page">
+
+    <section class="shop-layout">
+
+        <!-- LEFT FILTER SIDEBAR -->
+        <aside class="shop-filters">
+
+            <h2>FILTER BY</h2>
+
+            <!-- CATEGORY -->
+            <div class="filter-group">
+                <h3>Category</h3>
+
+                <label><input type="checkbox" name="category" value="T-Shirts"> T-Shirts</label>
+                <label><input type="checkbox" name="category" value="Crop Tops"> Crop Tops</label>
+                <label><input type="checkbox" name="category" value="Hoodies"> Hoodies</label>
+                <label><input type="checkbox" name="category" value="Sweatshirts"> Sweatshirts</label>
+                <label><input type="checkbox" name="category" value="Accessories"> Accessories</label>
+            </div>
+
+            <!-- SIZE -->
+          <div class="filter-group">
+          <h3>Size</h3>
+
+          <div class="size-options">
+        <label><input type="checkbox" name="size" value="XS"><span>XS</span></label>
+        <label><input type="checkbox" name="size" value="S"><span>S</span></label>
+        <label><input type="checkbox" name="size" value="M"><span>M</span></label>
+        <label><input type="checkbox" name="size" value="L"><span>L</span></label>
+        <label><input type="checkbox" name="size" value="XL"><span>XL</span></label>
+            </div>
+           </div>
+            
+<!-- COLOUR -->
+<div class="filter-group">
+    <h3>Colour</h3>
+
+    <div class="colour-options">
+        <label>
+            <input type="checkbox" name="colour" value="Cream">
+            <span class="colour-swatch cream"></span>
+            Cream
+        </label>
+
+        <label>
+            <input type="checkbox" name="colour" value="Maroon">
+            <span class="colour-swatch maroon"></span>
+            Maroon
+        </label>
+
+        <label>
+            <input type="checkbox" name="colour" value="Red">
+            <span class="colour-swatch red"></span>
+            Red
+        </label>
+
+        <label>
+            <input type="checkbox" name="colour" value="Black">
+            <span class="colour-swatch black"></span>
+            Black
+        </label>
+
+        <label>
+            <input type="checkbox" name="colour" value="White">
+            <span class="colour-swatch white"></span>
+            White
+        </label>
+
+        <label>
+            <input type="checkbox" name="colour" value="Pink">
+            <span class="colour-swatch pink"></span>
+            Pink
+        </label>
+    </div>
+</div>
+            <!-- PRICE -->
+            <div class="filter-group">
+                <h3>Price</h3>
+
+                <input
+                    type="range"
+                    id="price-filter"
+                    min="299"
+                    max="1499"
+                    value="1499"
+                >
+
+                <p>₹299 – ₹<span id="price-value">1499</span></p>
+            </div>
+
+        </aside>
+
+        <!-- RIGHT PRODUCT AREA -->
+        <section class="shop-catalogue">
+
+            <div class="shop-sort">
+
+                <p>All Products</p>
+
+                <select id="sort-products">
+                    <option value="featured">Featured</option>
+                    <option value="newest">Newest</option>
+                    <option value="low-high">Price: Low to High</option>
+                    <option value="high-low">Price: High to Low</option>
+                </select>
+
+            </div>
+
+            <div class="product-grid shop-products-scroll" id="product-grid">
+                <!-- Products will appear here using JavaScript -->
+            </div>
+
+        </section>
+
+    </section>
+
+</main>
+<script src="shop.js"></script>
+</body>
+</html>

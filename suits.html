@@ -1,0 +1,37 @@
+<main class="collection-page">
+<div class="collection-toolbar">
+        <h1 class="collection-title">suits (<span id="collection-count">0</span>)</h1>
+        <link rel="stylesheet" href="style.css">
+        <label class="collection-sort">
+            Sort by:
+            <select id="sort-products">
+                <option value="newest">Newest</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price: High to Low</option>
+            </select>
+        </label>
+    </div>
+  <div id="product-grid" class="products-grid"></div>
+</main>
+<script>window.pageCollection = "suits";</script>
+<script src="shop.js"></script>
+<script>
+(function () {
+    var name = window.pageCollection;
+    var items = products.filter(function (p) {
+        return collectionMap[name].includes(p.id);
+    });
+
+    document.getElementById("collection-count").textContent = items.length;
+
+    document.getElementById("sort-products").addEventListener("change", function () {
+        var sorted = items.slice();
+        if (this.value === "low-high") sorted.sort(function (a, b) { return a.price - b.price; });
+        else if (this.value === "high-low") sorted.sort(function (a, b) { return b.price - a.price; });
+        else sorted.sort(function (a, b) { return b.id - a.id; });
+        displayProducts(sorted);
+    });
+})();
+</script>
+</body>
+</html>

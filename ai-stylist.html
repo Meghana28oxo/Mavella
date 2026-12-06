@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Stylist | Mavella</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+    <!-- AI STYLIST CHAT PAGE -->
+    <main class="mavella-chat-page">
+
+        <section class="mavella-chat">
+
+            <!-- CHAT HEADER -->
+            <div class="mavella-chat-header">
+                <div class="stylist-avatar">M</div>
+
+                <div class="stylist-info">
+                    <h1>Mavella AI Stylist</h1>
+                    <p>
+                        <span class="online-dot"></span>
+                        Your personal fashion assistant
+                    </p>
+                </div>
+
+                <button type="button" id="restart-chat" class="restart-chat">
+                    Start again
+                </button>
+            </div>
+
+            <!-- CHAT MESSAGES -->
+            <div class="mavella-chat-messages" id="chat-messages"
+                 aria-live="polite">
+
+                <div class="chat-message bot-message">
+                    <div class="message-avatar">M</div>
+
+                    <div class="message-content">
+                        <p>
+                            Hi, lovely! Welcome to Mavella
+                            <span class="chat-emoji">✨</span>
+                        </p>
+
+                        <p>
+                            Let's create an outfit that feels
+                            <em>completely you.</em>
+                        </p>
+
+                        <p>What are you dressing up for?</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- CLICKABLE CHAT OPTIONS -->
+            <div class="mavella-chat-options" id="chat-options">
+                <button type="button" class="chat-option"
+                        data-answer="Birthday party">
+                    Birthday party 🎂
+                </button>
+
+                <button type="button" class="chat-option"
+                        data-answer="Casual day out">
+                    Casual day out 🌷
+                </button>
+
+                <button type="button" class="chat-option"
+                        data-answer="Date night">
+                    Date night 💕
+                </button>
+
+                <button type="button" class="chat-option"
+                        data-answer="College">
+                    College 🎀
+                </button>
+
+                <button type="button" class="chat-option"
+                        data-answer="Wedding or special event">
+                    Wedding / Special event ✨
+                </button>
+
+                <button type="button" class="chat-option"
+                        data-answer="Something else">
+                    Something else
+                </button>
+            </div>
+
+            <!-- MESSAGE INPUT -->
+            <form class="mavella-chat-input" id="chat-form">
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Type your message..."
+                    autocomplete="off"
+                    aria-label="Type your message"
+                >
+
+                <button type="submit" aria-label="Send message">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 20L21 12L3 4L5 11L15 12L5 13L3 20Z"
+                              fill="currentColor"/>
+                    </svg>
+                </button>
+            </form>
+
+            <p class="chat-footer-note">
+                Made with love by Mavella
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    <script src="ai-stylist.js"></script>
+
+</body>
+</html>
